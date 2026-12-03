@@ -412,18 +412,22 @@ input:focus, select:focus, textarea:focus {
   border: 1px solid var(--gold);
   box-shadow: var(--shadow-lg);
   background: var(--cream);
-  aspect-ratio: 4 / 4.4;
+  margin-top: -1.5rem;
+  
 }
-.hero__frame img { width: 100%; height: 100%; object-fit: cover; }
+.hero__frame img { width: 100%; height: auto; object-fit:initial; }
 .hero__float {
   position: absolute;
   background: var(--ivory);
   border: 1px solid var(--line);
   border-radius: 14px;
   box-shadow: var(--shadow-md);
-  padding: .7rem .95rem;
+  padding: .5rem .75rem;
   font-size: .78rem;
+  margin-left: -5rem;
+  margin-top: -3.5rem;
   display: flex; gap: .55rem; align-items: center;
+  /* border: 2px solid red; */
 }
 .hero__float strong { display: block; font-size: .86rem; color: var(--green); }
 .hero__float--a { left: -14px; top: 14%; }
